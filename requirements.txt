@@ -1,0 +1,36 @@
+# LangChain + LCEL + Runnables
+langchain
+langchain-core
+langchain-community
+
+# Groq LLM
+langchain-groq
+
+
+
+# Tavily Search
+tavily-python
+
+# Web scraping
+beautifulsoup4
+requests
+
+# Environment variables
+python-dotenv
+
+# Data validation
+pydantic
+
+# HTML parsing
+lxml
+aiohttp
+
+rich
+
+# Retry + robustness
+tenacity
+
+orjson
+html5lib
+
+pandas
